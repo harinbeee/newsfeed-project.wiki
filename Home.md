@@ -5,15 +5,15 @@
 
 - **POST**
   - [회원가입하기](https://github.com/harinbeee/newsfeed-project/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85%ED%95%98%EA%B8%B0)
-  - 로그인하기
-  - 로그아웃하기
+  - [로그인하기](https://github.com/harinbeee/newsfeed-project/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8%ED%95%98%EA%B8%B0)
+  - [로그아웃하기](https://github.com/harinbeee/newsfeed-project/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83%ED%95%98%EA%B8%B0)
 
 - **PATCH**
-  - 프로필 수정하기
-  - 비밀번호 수정하기
+  - [프로필 수정하기](https://github.com/harinbeee/newsfeed-project/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
+  - [비밀번호 수정하기](https://github.com/harinbeee/newsfeed-project/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
 
 - **DELETE**
-  - 회원탈퇴하기
+  - [회원탈퇴하기](https://github.com/harinbeee/newsfeed-project/wiki/%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4%ED%95%98%EA%B8%B0)
 
 ---
 
