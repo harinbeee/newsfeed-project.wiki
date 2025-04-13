@@ -4,7 +4,7 @@
   - [프로필 조회하기](https://github.com/harinbeee/newsfeed-project/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 
 - **POST**
-  - 회원가입하기
+  - [회원가입하기](https://github.com/harinbeee/newsfeed-project/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85%ED%95%98%EA%B8%B0)
   - 로그인하기
   - 로그아웃하기
 
