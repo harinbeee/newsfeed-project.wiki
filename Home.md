@@ -1,3 +1,5 @@
+## 📌 BASE URI: https://localhost:8080/
+
 ### Users
 
 - **GET**
