@@ -38,17 +38,17 @@
 
 
 - **GET**
-  - 댓글 단건 조회하기
+  - [댓글 조회하기](https://github.com/harinbeee/newsfeed-project/wiki/%EB%8C%93%EA%B8%80-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 
 - **POST**
-  - 댓글 작성하기
-  - 댓글 좋아요하기
+  - [댓글 작성하기](https://github.com/harinbeee/newsfeed-project/wiki/%EB%8C%93%EA%B8%80-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
+  - [댓글 좋아요하기](https://github.com/harinbeee/newsfeed-project/wiki/%EB%8C%93%EA%B8%80-%EC%A2%8B%EC%95%84%EC%9A%94%ED%95%98%EA%B8%B0)
 
 - **PATCH**
-  - 댓글 수정하기
+  - [댓글 수정하기](https://github.com/harinbeee/newsfeed-project/wiki/%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
 
 - **DELETE**
-  - 댓글 삭제하기
+  - [댓글 삭제하기](https://github.com/harinbeee/newsfeed-project/wiki/%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)
 
 ---
 
