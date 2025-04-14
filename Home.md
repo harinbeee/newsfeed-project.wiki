@@ -55,6 +55,7 @@
 ### Friends
 
 - **GET**
+  - [친구 목록 조회하기](https://github.com/harinbeee/newsfeed-project/wiki/%EC%B9%9C%EA%B5%AC-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
   - [내가 보낸 친구 요청 목록 조회하기](https://github.com/harinbeee/newsfeed-project/wiki/%EB%82%B4%EA%B0%80-%EB%B3%B4%EB%82%B8-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
   - [나에게 온 친구 요청 목록 조회하기](https://github.com/harinbeee/newsfeed-project/wiki/%EB%82%98%EC%97%90%EA%B2%8C-%EC%98%A8-%EC%B9%9C%EA%B5%AC-%EC%9A%94%EC%B2%AD-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 
